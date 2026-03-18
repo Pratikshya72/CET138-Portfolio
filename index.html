@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CET138 Full Stack Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .css-demo-card {
+            background-color: #f8f9fa;
+            border: 3px solid #007bff;
+            padding: 20px;
+            border-radius: 15px;
+            transition: transform 0.3s;
+        }
+        .css-demo-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-dark bg-dark mb-4">
+        <div class="container">
+            <span class="navbar-brand mb-0 h1">Full Stack Development Portfolio</span>
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <section class="mb-5 p-4 bg-white shadow-sm rounded">
+            <h2>1. What is Full Stack Development?</h2>
+            <p>Full stack development involves working on both the <strong>Front-end</strong> (what users see) and the <strong>Back-end</strong> (the server, database, and logic). A full stack developer has the skills to build a complete web application from start to finish.</p>
+        </section>
+
+        <section class="mb-5 p-4 bg-white shadow-sm rounded">
+            <h2>2. HTML (HyperText Markup Language)</h2>
+            <p>HTML provides the structure of a webpage using semantic tags. Below is a structured table showing common full stack technologies:</p>
+            <table class="table table-bordered">
+                <thead>
+                    <tr>
+                        <th>Layer</th>
+                        <th>Technology</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Front-end</td>
+                        <td>HTML, CSS, JavaScript</td>
+                    </tr>
+                    <tr>
+                        <td>Back-end</td>
+                        <td>Node.js, Python, PHP</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="mb-5 p-4 bg-white shadow-sm rounded">
+            <h2>3. CSS (Cascading Style Sheets)</h2>
+            <p>CSS is used to style HTML elements. The card below demonstrates custom CSS properties like borders, padding, border-radius, and a hover effect:</p>
+            <div class="css-demo-card">
+                <h3>Styled with Custom CSS</h3>
+                <p>This box changes slightly when you hover your mouse over it using the CSS <code>:hover</code> selector.</p>
+            </div>
+        </section>
+
+        <section class="mb-5 p-4 bg-white shadow-sm rounded">
+            <h2>4. Bootstrap Framework</h2>
+            <p>Bootstrap is a CSS framework used for responsive design. This section uses the Bootstrap <strong>Grid System</strong> to create columns that automatically stack on mobile devices:</p>
+            <div class="row text-center">
+                <div class="col-md-4 p-2">
+                    <div class="bg-primary text-white p-3 rounded">Column 1 (Responsive)</div>
+                </div>
+                <div class="col-md-4 p-2">
+                    <div class="bg-success text-white p-3 rounded">Column 2 (Responsive)</div>
+                </div>
+                <div class="col-md-4 p-2">
+                    <div class="bg-danger text-white p-3 rounded">Column 3 (Responsive)</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="mb-5 p-4 bg-white shadow-sm rounded text-center">
+            <h2>5. JavaScript</h2>
+            <p>JavaScript adds interactivity to the web. Click the button below to see DOM manipulation in action:</p>
+            <h3 id="js-output" class="text-secondary">Waiting for click...</h3>
+            <button class="btn btn-dark" onclick="updateText()">Click Me</button>
+        </section>
+
+    </main>
+
+    <footer class="text-center py-4 text-muted">
+        <p>&copy; 2024 Full Stack Development Portfolio</p>
+    </footer>
+
+    <script>
+        function updateText() {
+            document.getElementById('js-output').innerHTML = "JavaScript is working!";
+            document.getElementById('js-output').style.color = "green";
+        }
+    </script>
+
+</body>
+</html>
